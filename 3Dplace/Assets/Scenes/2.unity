@@ -1492,8 +1492,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7394f364de265c04e9953ce8b6b490d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactzoon
-  prompt: {fileID: 0}
-  panel: {fileID: 0}
+  prompt: {fileID: 1915193349}
+  panel: {fileID: 1261516592}
 --- !u!65 &332551008
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2003,7 +2003,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f3e1ee5236dfa9b4b98fe5672521cb11, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 755c517e7074be4498256c68ab390c36, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3192,7 +3192,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e8e22e79c72992a478019baf5ccf5386, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f3e1ee5236dfa9b4b98fe5672521cb11, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3257,8 +3257,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7394f364de265c04e9953ce8b6b490d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactzoon
-  prompt: {fileID: 0}
-  panel: {fileID: 0}
+  prompt: {fileID: 1915193349}
+  panel: {fileID: 2145574580}
 --- !u!65 &639269213
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3985,7 +3985,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d18a8144570b4d542909ee7ea9f544d5, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f3e1ee5236dfa9b4b98fe5672521cb11, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -4660,7 +4660,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 22f590c777c695f458a42cea98662971, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 9c20f1fe1748de242b1b196ac17adfc3, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -5490,8 +5490,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7394f364de265c04e9953ce8b6b490d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactzoon
-  prompt: {fileID: 0}
-  panel: {fileID: 0}
+  prompt: {fileID: 1915193349}
+  panel: {fileID: 1913965841}
 --- !u!65 &953387108
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5963,7 +5963,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 336184778498bbe4ab19eab884fc0eef, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6894b08e4bc28014085820dd742805ac, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -6214,6 +6214,10 @@ PrefabInstance:
     - target: {fileID: 6760800203361166234, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
       propertyPath: m_Name
       value: Capsule
+      objectReference: {fileID: 0}
+    - target: {fileID: 6760800203361166234, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
+      propertyPath: m_TagString
+      value: Player
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6938,8 +6942,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7394f364de265c04e9953ce8b6b490d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactzoon
-  prompt: {fileID: 0}
-  panel: {fileID: 0}
+  prompt: {fileID: 1915193349}
+  panel: {fileID: 540267850}
 --- !u!65 &1385619815
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7187,7 +7191,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[ Receding Blue ]'
+  m_text: "[ LOST THREAD: \uD478\uB978 \uC2E4\uC758 \uC5F0\uACB0 ]"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8d0f88b82935dba4684599268b376dc8, type: 2}
   m_sharedMaterial: {fileID: 7732551469710843634, guid: 8d0f88b82935dba4684599268b376dc8, type: 2}
@@ -12965,7 +12969,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[ Receding Blue ]'
+  m_text: "[ LOST THREAD: \uD478\uB978 \uC2E4\uC758 \uC5F0\uACB0 ]"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8d0f88b82935dba4684599268b376dc8, type: 2}
   m_sharedMaterial: {fileID: 7732551469710843634, guid: 8d0f88b82935dba4684599268b376dc8, type: 2}
@@ -13316,8 +13320,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7394f364de265c04e9953ce8b6b490d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactzoon
-  prompt: {fileID: 0}
-  panel: {fileID: 0}
+  prompt: {fileID: 1915193349}
+  panel: {fileID: 282013420}
 --- !u!65 &1738645969
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -19344,7 +19348,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 22f590c777c695f458a42cea98662971, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ab44bfbe10ab74f43a97ec54de229818, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
