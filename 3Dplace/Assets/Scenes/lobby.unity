@@ -427,7 +427,7 @@ LineRenderer:
   m_MaskInteraction: 0
   m_Positions:
   - {x: -90, y: -0.409996, z: -266}
-  - {x: 0, y: 24.4, z: -372}
+  - {x: 0, y: -0.409996, z: -372}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 0.1
@@ -795,7 +795,7 @@ LineRenderer:
   m_MaskInteraction: 0
   m_Positions:
   - {x: -90, y: -0.409996, z: -266}
-  - {x: 0, y: 24.4, z: -372}
+  - {x: 0, y: -0.409996, z: -372}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 0.1
@@ -44896,7 +44896,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2555948991413823611, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
       propertyPath: moveSpeed
-      value: 50
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 6760800203361166234, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
       propertyPath: m_Name

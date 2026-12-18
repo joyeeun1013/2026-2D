@@ -306,6 +306,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2555948991413823611, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
+      propertyPath: moveSpeed
+      value: 80
+      objectReference: {fileID: 0}
     - target: {fileID: 4639418597508881550, guid: 67a0cf4a88d710143a2eeea123483b86, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
